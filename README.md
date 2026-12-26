@@ -6,8 +6,8 @@
 </a>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/muhammad-hammad-sabir/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-muhammad--hammad--sabir-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1E1B4B" /></a>
-  <a href="https://wakaconsulting.com/"><img alt="Waka Consulting" src="https://img.shields.io/badge/Waka_Consulting-wakaconsulting.com-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1E1B4B" /></a>
+  <a href="https://www.linkedin.com/in/muhammad-hammad-sabir/"><img alt="LinkedIn: muhammad-hammad-sabir" src="./assets/badge-linkedin.svg" height="28" /></a>
+  <a href="https://wakaconsulting.com/"><img alt="Website: wakaconsulting.com" src="./assets/badge-website.svg" height="28" /></a>
 </p>
 
 <br />

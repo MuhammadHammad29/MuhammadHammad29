@@ -277,3 +277,31 @@ for p in PAL:
         icon, badge, title, summary, hl, chips, acc = rest
         write(f"card-{slug}-{p}.svg", card(p, icon, badge, title, summary, hl, chips, badge.startswith("PRIVATE"), acc))
 print(len(os.listdir(OUT)), "files")
+
+# ---------------- LINK BADGES (one version works on light and dark) ----------------
+def badge(label, value, color, icon=None):
+    H = 28; fs = 11
+    pad = 12; iconw = 18 if icon else 0
+    ltl = len(label) * 8.6
+    vtl = len(value) * 9.4
+    lw = int(ltl + pad * 2 + iconw)
+    vw = int(vtl + pad * 2)
+    W = lw + vw
+    ic = ""
+    if icon == "globe":
+        cx, cy, r = pad + 6, H / 2, 6
+        ic = (f'<g fill="none" stroke="#FFFFFF" stroke-width="1.3">'
+              f'<circle cx="{cx}" cy="{cy}" r="{r}"/>'
+              f'<ellipse cx="{cx}" cy="{cy}" rx="2.6" ry="{r}"/>'
+              f'<path d="M{cx-r} {cy}h{2*r}"/>'
+              f'<path d="M{cx-r+1} {cy-3.2}h{2*r-2} M{cx-r+1} {cy+3.2}h{2*r-2}"/></g>')
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{e(label)}: {e(value)}">
+<rect width="{lw}" height="{H}" fill="#1E1B4B"/>
+<rect x="{lw}" width="{vw}" height="{H}" fill="{color}"/>
+{ic}
+<text x="{pad + iconw}" y="18.5" font-family="Verdana, DejaVu Sans, sans-serif" font-size="{fs}" textLength="{ltl:.0f}" lengthAdjust="spacingAndGlyphs" fill="#FFFFFF">{e(label.upper())}</text>
+<text x="{lw + pad}" y="18.5" font-family="Verdana, DejaVu Sans, sans-serif" font-size="{fs}" font-weight="700" textLength="{vtl:.0f}" lengthAdjust="spacingAndGlyphs" fill="#FFFFFF">{e(value.upper())}</text>
+</svg>'''
+
+write("badge-linkedin.svg", badge("LinkedIn", "muhammad-hammad-sabir", "#7C3AED"))
+write("badge-website.svg", badge("Website", "wakaconsulting.com", "#0891B2", icon="globe"))
