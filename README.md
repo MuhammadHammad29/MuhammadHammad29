@@ -64,8 +64,8 @@ I'm a product-minded full-stack engineer and the Technical Co-Founder of [Waka C
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h5-dark.svg" /><img alt="Activity" src="./assets/h5-light.svg" width="100%" /></picture>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=MuhammadHammad29&show_icons=true&custom_title=GitHub%20activity&border_radius=18&bg_color=11102A&title_color=F5F3FF&text_color=C9C6E8&icon_color=22D3EE&border_color=2A2756&hide=stars" /><img alt="GitHub stats" height="170" src="https://github-readme-stats.vercel.app/api?username=MuhammadHammad29&show_icons=true&custom_title=GitHub%20activity&border_radius=18&bg_color=FFFFFF&title_color=1E1B4B&text_color=3F3C6E&icon_color=7C3AED&border_color=E3DEF8&hide=stars" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadHammad29&layout=compact&langs_count=8&border_radius=18&bg_color=11102A&title_color=F5F3FF&text_color=C9C6E8&border_color=2A2756&hide=jupyter%20notebook,blade" /><img alt="Top languages" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadHammad29&layout=compact&langs_count=8&border_radius=18&bg_color=FFFFFF&title_color=1E1B4B&text_color=3F3C6E&border_color=E3DEF8&hide=jupyter%20notebook,blade" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MuhammadHammad29/MuhammadHammad29/output/stats-dark.svg" /><img alt="GitHub activity: contributions, commits, pull requests and streak" src="https://raw.githubusercontent.com/MuhammadHammad29/MuhammadHammad29/output/stats-light.svg" width="49%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MuhammadHammad29/MuhammadHammad29/output/langs-dark.svg" /><img alt="Top languages across public repositories" src="https://raw.githubusercontent.com/MuhammadHammad29/MuhammadHammad29/output/langs-light.svg" width="49%" /></picture>
 </p>
 
 <p align="center">
